@@ -5,7 +5,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from autoscraper.utils import unique
+from autoscraper.utils import forall, unique
 
 class AutoScraper(object):
     request_headers = {
