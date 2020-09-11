@@ -299,6 +299,11 @@ class AutoScraper(object):
         return similar, exact
 
     def remove_rules(self, rules):
+<<<<<<< HEAD
+        self.stack_list = [x for x in self.stack_list if x['stack_id'] not in rules]
+
+    def keep_rules(self, rules):
+=======
         """
         Removes a list of learned rules from stack_list.
 
@@ -324,6 +329,7 @@ class AutoScraper(object):
             A list of rules to keep in stack_list.
         """
 
+>>>>>>> 69dbdc1e1cd0943578ea0fd0b4bb2a836a262fdb
         self.stack_list = [x for x in self.stack_list if x['stack_id'] in rules]
 
     def generate_python_code(self):
